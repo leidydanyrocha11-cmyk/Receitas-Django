@@ -1,0 +1,32 @@
+{% extends 'receitas/base.html' %}
+
+{% block titulo %}{{ receita.nome }}{% endblock %}
+
+{% block conteudo %}
+    <a href="{% url 'home' %}">← Voltar para todas as receitas</a>
+
+    <div class="detalhe">
+        <h2>{{ receita.nome }}</h2>
+        <p>{{ receita.get_tipo_display }}</p>
+        <p>⏱️ {{ receita.tempo_preparo }} minutos · 🍽️ Rende {{ receita.porcoes }} porç{{ receita.porcoes|pluralize:"ão,ões" }}</p>
+
+        <h3>🛒 Ingredientes</h3>
+        <p class="ingredientes">{{ receita.ingredientes|linebreaksbr }}</p>
+
+        <!-- Evento no NAVEGADOR: mostrar/esconder o modo de preparo (JavaScript) -->
+        <div class="area-preparo">
+            <button id="botao-preparo" class="botao preparo" type="button">📖 Mostrar modo de preparo</button>
+            <div id="modo-preparo" class="modo-preparo" hidden>
+                <h3>👩‍🍳 Modo de preparo</h3>
+                <p>{{ receita.modo_preparo|linebreaksbr }}</p>
+            </div>
+        </div>
+
+        <!-- Evento no SERVIDOR: soma +1 no contador do banco de dados (POST) -->
+        <p class="contador">👩‍🍳 Esta receita já foi feita {{ receita.vezes_feita }} vez{{ receita.vezes_feita|pluralize:"es" }}.</p>
+        <form method="post" action="{% url 'fiz' receita.id %}">
+            {% csrf_token %}
+            <button type="submit" class="botao">✅ Fiz esta receita</button>
+        </form>
+    </div>
+{% endblock %}

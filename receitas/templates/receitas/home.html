@@ -1,0 +1,17 @@
+{% extends 'receitas/base.html' %}
+
+{% block conteudo %}
+    <h2>Todas as receitas</h2>
+
+    <p class="entradas">
+        Você já abriu o livro de receitas {{ entradas }} vez{{ entradas|pluralize:'es' }}! 🎟️
+    </p>
+
+    <div class="grade">
+        {% for receita in receitas %}
+            {% include 'receitas/_card.html' with receita=receita %}
+        {% empty %}
+            <p>Nenhuma receita no livro ainda. Que tal <a href="{% url 'cadastrar' %}">cadastrar a primeira</a>?</p>
+        {% endfor %}
+    </div>
+{% endblock %}

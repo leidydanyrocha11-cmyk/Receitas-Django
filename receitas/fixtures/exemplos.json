@@ -1,0 +1,54 @@
+[
+  {
+    "model": "receitas.receita",
+    "pk": 1,
+    "fields": {
+      "nome": "Brigadeiro",
+      "tipo": "doce",
+      "tempo_preparo": 20,
+      "porcoes": 20,
+      "ingredientes": "1 lata de leite condensado\n1 colher (sopa) de manteiga\n2 colheres (sopa) de chocolate em pó\nChocolate granulado para enrolar",
+      "modo_preparo": "1. Coloque o leite condensado, a manteiga e o chocolate em pó numa panela.\n2. Mexa em fogo baixo, sem parar, até a massa desgrudar do fundo da panela.\n3. Passe para um prato untado e espere esfriar.\n4. Com as mãos untadas, faça bolinhas e passe no granulado.",
+      "vezes_feita": 0
+    }
+  },
+  {
+    "model": "receitas.receita",
+    "pk": 2,
+    "fields": {
+      "nome": "Pão de Queijo",
+      "tipo": "salgado",
+      "tempo_preparo": 50,
+      "porcoes": 8,
+      "ingredientes": "500 g de polvilho azedo\n1 xícara de leite\n1/2 xícara de óleo\n1 colher (chá) de sal\n2 ovos\n200 g de queijo meia cura ralado",
+      "modo_preparo": "1. Ferva o leite com o óleo e o sal.\n2. Despeje sobre o polvilho e misture bem (escalde).\n3. Espere amornar, junte os ovos e o queijo e sove até a massa ficar lisa.\n4. Faça bolinhas e coloque numa assadeira.\n5. Asse em forno preaquecido a 200 °C por uns 25 minutos, até dourar.",
+      "vezes_feita": 0
+    }
+  },
+  {
+    "model": "receitas.receita",
+    "pk": 3,
+    "fields": {
+      "nome": "Suco de Laranja com Cenoura",
+      "tipo": "bebida",
+      "tempo_preparo": 10,
+      "porcoes": 2,
+      "ingredientes": "4 laranjas\n1 cenoura média\nGelo a gosto",
+      "modo_preparo": "1. Esprema as laranjas.\n2. Descasque e corte a cenoura em pedaços.\n3. Bata o suco e a cenoura no liquidificador.\n4. Coe, se preferir, e sirva com gelo.",
+      "vezes_feita": 0
+    }
+  },
+  {
+    "model": "receitas.receita",
+    "pk": 4,
+    "fields": {
+      "nome": "Bolo de Cenoura",
+      "tipo": "doce",
+      "tempo_preparo": 70,
+      "porcoes": 12,
+      "ingredientes": "3 cenouras médias\n3 ovos\n1 xícara de óleo\n2 xícaras de açúcar\n2 e 1/2 xícaras de farinha de trigo\n1 colher (sopa) de fermento em pó",
+      "modo_preparo": "1. Bata no liquidificador as cenouras picadas, os ovos e o óleo.\n2. Numa tigela, misture essa massa com o açúcar e a farinha.\n3. Junte o fermento e misture devagar.\n4. Coloque numa forma untada e enfarinhada.\n5. Asse em forno preaquecido a 180 °C por uns 40 minutos.",
+      "vezes_feita": 0
+    }
+  }
+]

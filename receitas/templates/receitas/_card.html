@@ -1,0 +1,15 @@
+<div class="card">
+    <h3><a href="{% url 'detalhe' receita.id %}">{{ receita.nome }}</a></h3>
+    <p>{{ receita.get_tipo_display }}</p>
+    <p>⏱️ {{ receita.tempo_preparo }} min · 🍽️ {{ receita.porcoes }} porç{{ receita.porcoes|pluralize:"ão,ões" }}</p>
+
+    {% if receita.tempo_preparo <= 20 %}
+        <span class="selo">⚡ Rápida</span>
+    {% elif receita.tempo_preparo <= 60 %}
+        <span class="selo">🕐 Média</span>
+    {% else %}
+        <span class="selo">🐢 Demorada</span>
+    {% endif %}
+
+    <p>👩‍🍳 Feita {{ receita.vezes_feita }} vez{{ receita.vezes_feita|pluralize:"es" }}</p>
+</div>

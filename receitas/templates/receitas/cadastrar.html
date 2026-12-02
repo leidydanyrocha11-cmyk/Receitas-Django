@@ -1,0 +1,22 @@
+{% extends 'receitas/base.html' %}
+
+{% block titulo %}Nova receita{% endblock %}
+
+{% block conteudo %}
+    <h2>Cadastrar uma nova receita 🍰</h2>
+    <form method="post" class="formulario" novalidate>
+        {% csrf_token %}
+
+        {% for campo in form %}
+            <div class="campo">
+                {{ campo.label_tag }}
+                {{ campo }}
+                {% for erro in campo.errors %}
+                    <p class="erro">⚠️ {{ erro }}</p>
+                {% endfor %}
+            </div>
+        {% endfor %}
+
+        <button type="submit" class="botao">Cadastrar</button>
+    </form>
+{% endblock %}

@@ -1,0 +1,155 @@
+/* Cores do tema Receitas: creme de cozinha com morango e chocolate */
+:root {
+    --fundo: #fdf6ec;
+    --painel: #ffffff;
+    --morango: #e5536b;
+    --chocolate: #6b3f2a;
+    --laranja: #f4a261;
+    --verde: #4f9d69;
+    --texto: #3d2b1f;
+    --cinza: #8a7a6d;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', serif;
+    background: var(--fundo);
+    color: var(--texto);
+}
+
+/* Topo */
+.topo {
+    background: var(--chocolate);
+    border-bottom: 6px solid var(--morango);
+    padding: 16px 24px;
+}
+.topo h1 { margin: 0; color: var(--fundo); }
+
+/* Menu (componente _menu.html) */
+.menu {
+    background: var(--morango);
+    padding: 10px 24px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+}
+.menu a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+.menu a:hover { text-decoration: underline; }
+
+/* Conteúdo */
+.conteudo {
+    max-width: 900px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+.conteudo a { color: var(--morango); }
+
+/* Contador da sessão */
+.entradas {
+    background: var(--painel);
+    border: 2px dashed var(--laranja);
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 999px;
+}
+
+/* Grade de cartões */
+.grade {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+/* Cartão da receita (componente _card.html) */
+.card {
+    background: var(--painel);
+    border: 2px solid var(--laranja);
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: 0 4px 0 var(--chocolate);
+}
+.card h3 { margin-top: 0; }
+.card h3 a {
+    color: var(--chocolate);
+    text-decoration: none;
+}
+.card h3 a:hover { color: var(--morango); }
+
+.selo {
+    display: inline-block;
+    background: var(--verde);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+}
+
+/* Página de detalhe */
+.detalhe {
+    background: var(--painel);
+    border: 2px solid var(--morango);
+    border-radius: 16px;
+    padding: 24px;
+    margin-top: 16px;
+}
+.ingredientes {
+    background: var(--fundo);
+    padding: 12px 16px;
+    border-radius: 10px;
+    line-height: 1.7;
+}
+.contador { font-weight: bold; color: var(--verde); }
+
+/* Modo de preparo (evento JavaScript) */
+.area-preparo {
+    margin: 20px 0;
+    padding: 16px;
+    border: 2px dashed var(--chocolate);
+    border-radius: 12px;
+}
+.modo-preparo { line-height: 1.7; }
+
+/* Botões */
+.botao {
+    background: var(--morango);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 999px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+}
+.botao:hover { filter: brightness(1.1); }
+.botao.preparo { background: var(--chocolate); }
+
+/* Formulário */
+.formulario {
+    background: var(--painel);
+    border: 2px solid var(--laranja);
+    padding: 24px;
+    border-radius: 16px;
+    max-width: 520px;
+}
+.campo { margin-bottom: 16px; }
+.campo label { display: block; font-weight: bold; margin-bottom: 4px; }
+.campo input, .campo textarea, .campo select {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid var(--laranja);
+    border-radius: 10px;
+    background: white;
+    color: var(--texto);
+    font-size: 1rem;
+    font-family: inherit;
+}
+.erro { color: var(--morango); margin: 4px 0 0; font-size: 0.9rem; font-weight: bold; }
